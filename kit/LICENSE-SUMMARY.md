@@ -32,3 +32,7 @@ A use is a brand use if any of these is true:
 - Follow the [guidelines](GUIDELINES.md).
 - Do not claim that another civic mason, or the Civic Mason project, endorses you.
 - Do not register "Civic Mason" or the brick mark as your own trademark.
+
+## Contact
+
+Maker shop registration and brand license inquiries: info@civicmason.com
