@@ -27,3 +27,14 @@ ul { padding-left:1.2rem; margin:0 0 1rem; color:var(--muted); }
 .kit-tiers dd { margin:0; color:var(--muted); }
 .kit-note { color:var(--muted2); font-size:.95rem; }
 @media (max-width:480px) { .kit-tiers div { grid-template-columns:1fr; gap:.15rem; } }
+
+/* Two old words */
+.kit-pair { display:grid; grid-template-columns:1fr 1fr; gap:0; margin:2rem 0 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.kit-word { padding:1.75rem 1.5rem 1.5rem 0; }
+.kit-word + .kit-word { padding-left:1.5rem; padding-right:0; border-left:1px solid var(--line); }
+.kit-word-big { margin:0; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:clamp(2.4rem,9vw,4.2rem); line-height:1; letter-spacing:.06em; text-transform:uppercase; }
+.kit-word-root { margin:.9rem 0 .4rem; color:var(--gold); }
+.kit-word-note { margin:0; color:var(--muted); font-size:.98rem; }
+.kit-sum { margin:2rem 0 .5rem; font-family:"Cormorant Garamond",Georgia,serif; font-size:clamp(1.5rem,5vw,2.1rem); line-height:1.25; font-weight:500; }
+.kit-call { margin:0 0 1.5rem; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:clamp(1.3rem,4.4vw,1.7rem); color:var(--gold); }
+@media (max-width:560px) { .kit-pair { grid-template-columns:1fr; } .kit-word { padding-right:0; } .kit-word + .kit-word { padding-left:0; border-left:0; border-top:1px solid var(--line); } }
