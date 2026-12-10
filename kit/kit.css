@@ -1,0 +1,40 @@
+/* Civic Mason kit page. Shares the palette and type of cm-initiation.css. */
+:root { --ink:#0a0c0b; --cream:#f4efe6; --gold:#e8d4a8; --muted:rgba(244,239,230,.78); --muted2:rgba(244,239,230,.5); --line:rgba(244,239,230,.14); }
+*,*::before,*::after { box-sizing:border-box; }
+html,body { margin:0; background:var(--ink); color:var(--cream); font-family:"Newsreader",Georgia,serif; font-size:1.08rem; line-height:1.6; }
+.kit { max-width:44rem; margin:0 auto; padding:clamp(1.5rem,5vw,3rem) clamp(1.25rem,5vw,2rem) 5rem; }
+.kit-home { display:inline-block; margin-bottom:3rem; opacity:.85; }
+.kit-home:hover,.kit-home:focus-visible { opacity:1; }
+h1,h2,.kit-kicker,blockquote { font-family:"Cormorant Garamond",Georgia,serif; }
+.kit-kicker { margin:0 0 .5rem; color:var(--gold); letter-spacing:.18em; text-transform:uppercase; font-size:.9rem; font-weight:600; }
+h1 { margin:0 0 1rem; font-size:clamp(2.2rem,7vw,3.4rem); line-height:1.08; font-weight:600; }
+.kit-lede { color:var(--muted); font-size:1.2rem; max-width:34rem; }
+section { margin-top:3.5rem; padding-top:2rem; border-top:1px solid var(--line); }
+h2 { margin:0 0 .75rem; font-size:1.7rem; font-weight:600; color:var(--gold); }
+p { margin:0 0 1rem; }
+blockquote { margin:0; font-size:clamp(1.4rem,4.5vw,1.9rem); line-height:1.35; font-weight:500; }
+a { color:var(--gold); text-underline-offset:.2em; }
+ul { padding-left:1.2rem; margin:0 0 1rem; color:var(--muted); }
+.kit-marks { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1rem; color:var(--cream); }
+.kit-marks p { margin:.5rem 0 0; font-size:.95rem; color:var(--muted); }
+.kit-marks a { margin-left:.5rem; }
+.kit-swatch { display:flex; align-items:center; justify-content:center; height:8rem; padding:1.5rem; border:1px solid var(--line); border-radius:14px; }
+.kit-swatch img { max-width:100%; max-height:100%; }
+.kit-swatch--tall { height:12rem; }
+.kit-tiers { margin:0 0 1.25rem; }
+.kit-tiers div { display:grid; grid-template-columns:8rem 1fr; gap:1rem; padding:.75rem 0; border-bottom:1px solid var(--line); }
+.kit-tiers dt { font-weight:500; }
+.kit-tiers dd { margin:0; color:var(--muted); }
+.kit-note { color:var(--muted2); font-size:.95rem; }
+@media (max-width:480px) { .kit-tiers div { grid-template-columns:1fr; gap:.15rem; } }
+
+/* Two old words */
+.kit-pair { display:grid; grid-template-columns:1fr 1fr; gap:0; margin:2rem 0 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.kit-word { padding:1.75rem 1.5rem 1.5rem 0; }
+.kit-word + .kit-word { padding-left:1.5rem; padding-right:0; border-left:1px solid var(--line); }
+.kit-word-big { margin:0; font-family:"Cormorant Garamond",Georgia,serif; font-weight:600; font-size:clamp(2.4rem,9vw,4.2rem); line-height:1; letter-spacing:.06em; text-transform:uppercase; }
+.kit-word-root { margin:.9rem 0 .4rem; color:var(--gold); }
+.kit-word-note { margin:0; color:var(--muted); font-size:.98rem; }
+.kit-sum { margin:2rem 0 .5rem; font-family:"Cormorant Garamond",Georgia,serif; font-size:clamp(1.5rem,5vw,2.1rem); line-height:1.25; font-weight:500; }
+.kit-call { margin:0 0 1.5rem; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:clamp(1.3rem,4.4vw,1.7rem); color:var(--gold); }
+@media (max-width:560px) { .kit-pair { grid-template-columns:1fr; } .kit-word { padding-right:0; } .kit-word + .kit-word { padding-left:0; border-left:0; border-top:1px solid var(--line); } }

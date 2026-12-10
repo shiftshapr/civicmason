@@ -448,3 +448,15 @@ body {
   white-space: nowrap;
   border: 0;
 }
+
+/* Quiet link to the kit */
+.cm-foot-brick {
+  display: inline-block;
+  opacity: 0.45;
+  transition: opacity 0.2s ease;
+}
+
+.cm-foot-brick:hover,
+.cm-foot-brick:focus-visible {
+  opacity: 1;
+}
